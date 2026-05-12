@@ -12,6 +12,11 @@ using System.IO;
 
 namespace registroctextop
 {
+    /// <summary>
+    /// GUTIERREZ RUIZ EVELYN PAMELA 12/05/2026
+    /// Esta clase representa el formulario principal de la aplicación de registro de productos.
+    /// Permite cargar, mostrar, agregar, eliminar y modificar productos, así como guardar los cambios en un archivo de texto al salir.
+    /// </summary>//
     public partial class Form1 : Form
     {
         List<Productocs> listproduct = new List<Productocs>();

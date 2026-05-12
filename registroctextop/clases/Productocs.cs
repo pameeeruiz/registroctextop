@@ -6,6 +6,10 @@ using System.Threading.Tasks;
 
 namespace registroctextop.clases
 {
+    /// <summary>
+    ///  GUTIERREZ RUIZ EVELYN PAMELA 12/05/2026
+    ///  Esta clase representa un producto con sus propiedades Id, Nombre y Precio.
+    /// </summary>
     public class Productocs
     {
         public int Id { get; set; }
